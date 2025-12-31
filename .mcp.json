@@ -1,0 +1,7 @@
+{
+  "spring-ai-calculator": {
+    "type": "streamable-http",
+    "url": "http://localhost:8080/mcp/sse",
+    "timeout": 30000
+  }
+}
